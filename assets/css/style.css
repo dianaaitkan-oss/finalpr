@@ -1,0 +1,21 @@
+
+:root{
+  --bg: #ffffff;
+  --text: #1f2328;
+  --muted: #6c757d;
+  --card-bg: #ffffff;
+}
+:root.dark{
+  --bg: #0b0d10;
+  --text: #e6edf3;
+  --muted: #9aa4af;
+  --card-bg: #111418;
+}
+.bg-body{ background-color: var(--bg) !important; }
+.text-body{ color: var(--text) !important; }
+.text-secondary{ color: var(--muted) !important; }
+.card{ background-color: var(--card-bg); }
+.hero-img { aspect-ratio: auto; object-fit: contain; background-color: #fff; }
+.product-card img{ aspect-ratio: 3/4; object-fit: cover; }
+.navbar .nav-link{ font-weight: 500; }
+form .is-invalid{ border-color: #dc3545; }

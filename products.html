@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Elegant wedding dresses boutique — modern silhouettes, classic styles, and custom fittings.">
+  <title>White Bouquet — Dresses</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body class="bg-body text-body">
+<header>
+  <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html" aria-label="White Bouquet home">White Bouquet</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="products.html">Dresses</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item">
+            <a class="btn btn-outline-dark ms-lg-2" href="cart.html" aria-label="View cart">
+              Cart <span class="badge bg-dark text-light align-text-top" id="cartCount">0</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+<main class="container py-4" id="top">
+  <div class="d-flex flex-column flex-lg-row align-items-lg-center justify-content-between gap-3 mb-3">
+    <h1 class="h3 fw-bold m-0">All dresses</h1>
+    <div class="d-flex gap-2">
+      <select id="filterStyle" class="form-select" aria-label="Filter by style">
+        <option value="all" selected>All styles</option>
+        <option value="a-line">A-line</option>
+        <option value="ball">Ball gown</option>
+        <option value="mermaid">Mermaid</option>
+        <option value="sheath">Sheath</option>
+      </select>
+      <select id="filterFabric" class="form-select" aria-label="Filter by fabric">
+        <option value="all" selected>All fabrics</option>
+        <option value="lace">Lace</option>
+        <option value="silk">Silk</option>
+        <option value="satin">Satin</option>
+        <option value="tulle">Tulle</option>
+      </select>
+      <input id="searchInput" class="form-control" placeholder="Search name… (e.g., Serene)" aria-label="Search by name">
+    </div>
+  </div>
+
+  <div class="row g-4" id="productGrid" aria-live="polite">
+    <!-- Example product card -->
+    <div class="col-6 col-md-4 col-lg-3" data-style="a-line" data-fabric="lace" data-name="aurora">
+      <div class="card h-100 product-card">
+        <img src="assets/img/dress1.jpg" class="card-img-top" alt="Aurora — lace A-line wedding dress">
+        <div class="card-body">
+          <div class="d-flex justify-content-between align-items-start">
+            <div>
+              <div class="fw-semibold">Aurora</div>
+              <small class="text-secondary">A‑line · Lace</small>
+            </div>
+            <button class="btn btn-sm btn-outline-dark quick-view" data-id="aurora" data-bs-toggle="modal" data-bs-target="#quickViewModal">Quick view</button>
+          </div>
+          <!-- Price Added -->
+          <div class="fw-semibold mt-2">$1200</div>
+          <!-- Reviews Added -->
+          <div class="d-flex gap-1 mt-2">
+            <span class="text-warning">★★★★☆</span>
+            <span class="text-secondary">(2 reviews)</span>
+          </div>
+        </div>
+        <div class="card-footer bg-white border-0">
+          <a href="product.html?id=aurora" class="btn btn-dark w-100">View details</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3" data-style="sheath" data-fabric="silk" data-name="serene">
+      <div class="card h-100 product-card">
+        <img src="assets/img/dress2.jpg" class="card-img-top" alt="Serene — silk minimalist wedding gown">
+        <div class="card-body">
+          <div class="d-flex justify-content-between align-items-start">
+            <div>
+              <div class="fw-semibold">Serene</div>
+              <small class="text-secondary">Sheath · Silk</small>
+            </div>
+            <button class="btn btn-sm btn-outline-dark quick-view" data-id="serene" data-bs-toggle="modal" data-bs-target="#quickViewModal">Quick view</button>
+          </div>
+          <!-- Price Added -->
+          <div class="fw-semibold mt-2">$1500</div>
+          <!-- Reviews Added -->
+          <div class="d-flex gap-1 mt-2">
+            <span class="text-warning">★★★★☆</span>
+            <span class="text-secondary">(3 reviews)</span>
+          </div>
+        </div>
+        <div class="card-footer bg-white border-0">
+          <a href="product.html?id=serene" class="btn btn-dark w-100">View details</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3" data-style="ball" data-fabric="tulle" data-name="celeste">
+      <div class="card h-100 product-card">
+        <img src="assets/img/dress3.jpg" class="card-img-top" alt="Celeste — classic ball gown wedding dress">
+        <div class="card-body">
+          <div class="d-flex justify-content-between align-items-start">
+            <div>
+              <div class="fw-semibold">Celeste</div>
+              <small class="text-secondary">Ball gown · Tulle</small>
+            </div>
+            <button class="btn btn-sm btn-outline-dark quick-view" data-id="celeste" data-bs-toggle="modal" data-bs-target="#quickViewModal">Quick view</button>
+          </div>
+          <!-- Price Added -->
+          <div class="fw-semibold mt-2">$1800</div>
+          <!-- Reviews Added -->
+          <div class="d-flex gap-1 mt-2">
+            <span class="text-warning">★★★★★</span>
+            <span class="text-secondary">(5 reviews)</span>
+          </div>
+        </div>
+        <div class="card-footer bg-white border-0">
+          <a href="product.html?id=celeste" class="btn btn-dark w-100">View details</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3" data-style="mermaid" data-fabric="satin" data-name="ivy">
+      <div class="card h-100 product-card">
+        <img src="assets/img/dress4.jpg" class="card-img-top" alt="Ivy — modern mermaid satin wedding dress">
+        <div class="card-body">
+          <div class="d-flex justify-content-between align-items-start">
+            <div>
+              <div class="fw-semibold">Ivy</div>
+              <small class="text-secondary">Mermaid · Satin</small>
+            </div>
+            <button class="btn btn-sm btn-outline-dark quick-view" data-id="ivy" data-bs-toggle="modal" data-bs-target="#quickViewModal">Quick view</button>
+          </div>
+          <!-- Price Added -->
+          <div class="fw-semibold mt-2">$1700</div>
+          <!-- Reviews Added -->
+          <div class="d-flex gap-1 mt-2">
+            <span class="text-warning">★★★☆☆</span>
+            <span class="text-secondary">(1 review)</span>
+          </div>
+        </div>
+        <div class="card-footer bg-white border-0">
+          <a href="product.html?id=ivy" class="btn btn-dark w-100">View details</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="mt-5 border-top py-4 bg-white">
+  <div class="container d-flex flex-column flex-md-row justify-content-between align-items-start gap-3">
+    <div>
+      <div class="fw-bold">White Bouquet</div>
+      <small>© <span id="year"></span> White Bouquet. All rights reserved.</small>
+    </div>
+    <ul class="list-unstyled">
+      <li><a class="link-dark" href="index.html">Home</a></li>
+      <li><a class="link-dark" href="products.html">Dresses</a></li>
+      <li><a class="link-dark" href="about.html">About</a></li>
+      <li><a class="link-dark" href="contact.html">Contact</a></li>
+      <li><a class="link-dark" href="cart.html">Cart</a></li>
+    </ul>
+    <div>
+      <div class="d-flex gap-2">
+        <button id="themeToggle" class="btn btn-sm btn-outline-dark" aria-pressed="false" aria-label="Toggle light/dark theme">Toggle theme</button>
+        <a class="btn btn-sm btn-dark" href="#top">Back to top</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
